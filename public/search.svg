@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 210" fill="none">
+ <defs>
+  <linearGradient id="sheet" x1="0" y1="0" x2=".9" y2="1">
+   <stop stop-color="white"/><stop offset="1" stop-color="#edefff"/>
+  </linearGradient>
+  <linearGradient id="back" x2=".8" y2=".9">
+   <stop stop-color="#c1c0ff"/><stop offset="1" stop-color="#7464ea"/>
+  </linearGradient>
+  <linearGradient id="handle" x1="0" y1="1" x2="0" y2="0">
+   <stop stop-color="#4132aa"/><stop offset=".6" stop-color="#6956e8"/><stop offset="1" stop-color="#a9a3ff"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2=".75" y2="1">
+   <stop stop-color="#c1bfff"/><stop offset=".45" stop-color="#8b7cfb"/><stop offset="1" stop-color="#5546d7"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+   <stop stop-color="#d8d6ff"/><stop offset=".55" stop-color="#f3f6ff"/><stop offset="1" stop-color="#b0c6ff"/>
+  </linearGradient>
+  <filter id="blur" x="-60%" y="-120%" width="220%" height="340%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="220%" height="230%">
+   <feDropShadow dx="1" dy="5" stdDeviation="5" flood-color="#6452c9" flood-opacity=".18"/>
+  </filter>
+  <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/>
+ </defs>
+ <ellipse cx="142" cy="182" rx="75" ry="6" fill="#d7d5f3" filter="url(#blur)"/>
+ <ellipse cx="137" cy="109" rx="117" ry="50" transform="rotate(-15 137 109)" stroke="#d3d2fc" stroke-width="1.4" stroke-dasharray="3 5"/>
+ <ellipse cx="139" cy="103" rx="85" ry="78" fill="#f2f3ff"/>
+ <use xlink:href="#star" transform="translate(52 62) scale(1.15)" fill="#897bf0"/>
+ <use xlink:href="#star" transform="translate(214 41) scale(1.2)" fill="#7062e3"/>
+ <use xlink:href="#star" transform="translate(229 56) scale(.6)" fill="#ada3ff"/>
+ <use xlink:href="#star" transform="translate(53 150) scale(.65)" fill="#9485ff"/>
+ <circle cx="28" cy="107" r="3" fill="#c4c2ff"/><circle cx="237" cy="128" r="3.4" fill="#b5b6ff"/>
+ <circle cx="82" cy="31" r="2.8" fill="#dad7ff"/><circle cx="187" cy="27" r="2.5" fill="#cec5ff"/>
+ <g filter="url(#shadow)">
+  <rect x="77" y="45" width="99" height="120" rx="12" transform="rotate(-15 126 105)" fill="url(#back)"/>
+  <rect x="85" y="43" width="94" height="120" rx="10" transform="rotate(-5 132 103)" fill="#e0e4ff" stroke="#b2b0fc"/>
+  <g transform="rotate(8 144 100)">
+   <path d="M108 36H166L192 62V148Q192 160 180 160H108Q96 160 96 148V48Q96 36 108 36Z" fill="url(#sheet)" stroke="#b7b8fa" stroke-width="1.5"/>
+   <path d="M165 37V54Q165 63 174 63H191" fill="#d4d4ff" stroke="#b7b8fa" stroke-width="1.5"/>
+   <path d="M113 63H140" stroke="#8d81f3" stroke-width="7" stroke-linecap="round"/>
+   <path d="M113 83H170M113 96H158M113 109H173M113 122H147M113 135H163" stroke="#c7cef9" stroke-width="5" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g filter="url(#shadow)">
+  <g transform="translate(169 115) rotate(45)">
+   <rect x="28" y="-5" width="29" height="10" rx="3" fill="#4635b0"/>
+   <rect x="42" y="-8" width="45" height="16" rx="8" fill="url(#handle)"/>
+   <path d="M50-5H77" stroke="#b6adff" stroke-linecap="round" stroke-width="1.6"/>
+  </g>
+  <circle cx="167" cy="116" r="36" fill="#4536bb"/>
+  <circle cx="168" cy="113" r="35" stroke="#b7afff" fill="url(#ring)"/>
+  <circle cx="168" cy="113" r="28" fill="url(#glass)" stroke="#5046c6" stroke-width="2"/>
+  <path d="M147 111Q149 95 165 92" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="m148 125 31-33m-22 43 33-35" stroke="white" stroke-opacity=".42" stroke-width="4"/>
+ </g>
+</svg>
